@@ -87,3 +87,7 @@ The VM must be shut down first.
 - **Logs:** each server writes `C:\lab-setup.log`.
 - **Won't work here:** Credential Guard and Application Guard, which need nested virtualization.
 - **Lab only.** The clients keep the kit's published password in their setup files. Keep the lab off production networks.
+
+## License
+
+[MIT](LICENSE) for these scripts. Microsoft's lab kit has its own terms.
