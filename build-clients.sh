@@ -51,4 +51,4 @@ for vm in "${clients[@]}"; do
 done
 define_vms "${clients[@]}"
 echo "Next: with all three servers running, start ${clients[*]} and leave them alone."
-echo "Each one restarts a few times and shuts itself down when it's finished (about 30 minutes)."
+echo "Each one restarts a few times and shuts itself down when it's finished (about 30 to 50 minutes)."

@@ -11,9 +11,6 @@ $run = {
     "$env:COMPUTERNAME started"
 }
 
-Write-Host 'DHCP leases on the lab network (GW1/CM1 should be here until their static IPs return):'
-Get-DhcpServerv4Scope | Get-DhcpServerv4Lease | Format-Table IPAddress, HostName, AddressState -AutoSize
-
 foreach ($server in 'GW1', 'CM1') {
     try {
         Invoke-Command -ComputerName $server -ScriptBlock $run

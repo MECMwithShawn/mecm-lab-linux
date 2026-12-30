@@ -55,5 +55,5 @@ if (-not ((Get-GPInheritance -Target $domain.DistinguishedName).GpoLinks | Where
     New-GPLink -Name $name -Target $domain.DistinguishedName -LinkEnabled Yes | Out-Null
 }
 $g = Get-GPO -Name $name
-"'$name' linked at $($domain.DistinguishedName) · computer version $($g.Computer.DSVersion)/$($g.Computer.SysvolVersion)"
+"'$name' linked at $($domain.DistinguishedName), computer version $($g.Computer.DSVersion)/$($g.Computer.SysvolVersion)"
 # Undo: Remove-GPLink -Name 'Lab - VM guest integration' -Target (Get-ADDomain).DistinguishedName
